@@ -1,0 +1,128 @@
+/* Cart messages and progress bars. Colors come from theme.json tokens. */
+
+.tilly-notice-slot:empty {
+	display: none;
+}
+
+.woocommerce-info,
+.woocommerce-message,
+.woocommerce-error,
+.wc-block-components-notice-banner,
+.wc-block-components-notice-banner.is-info {
+	--tilly-state: var(--wp--preset--color--accent);
+	display: block;
+	position: relative;
+	box-sizing: border-box;
+	inline-size: 100%;
+	margin-block: 0 32px;
+	margin-inline: 0;
+	padding-block: 20px;
+	padding-inline: 24px;
+	background: var(--wp--custom--notice--background);
+	color: var(--wp--preset--color--ink);
+	border: 1px solid var(--wp--custom--notice--border);
+	border-block-start: 1px solid var(--wp--custom--notice--border);
+	border-radius: var(--wp--custom--notice--radius);
+	font-size: 1rem;
+	font-weight: 600;
+	line-height: 1.5;
+	list-style: none;
+	overflow-wrap: anywhere;
+}
+
+.woocommerce-info::before,
+.woocommerce-message::before,
+.woocommerce-error::before {
+	content: none;
+}
+
+/* Block notices are text first: hide the status icon. */
+.wc-block-components-notice-banner > svg {
+	display: none;
+}
+
+.wc-block-components-notice-banner > .wc-block-components-notice-banner__content {
+	padding: 0;
+}
+
+.woocommerce-message,
+.wc-block-components-notice-banner.is-success,
+.is-success[role="status"] {
+	--tilly-state: var(--wp--preset--color--success);
+	border-color: var(--tilly-state);
+}
+
+.wc-block-components-notice-banner.is-warning,
+.woocommerce-info.is-warning {
+	--tilly-state: var(--wp--preset--color--warning);
+	border-color: var(--tilly-state);
+}
+
+.woocommerce-error,
+.wc-block-components-notice-banner.is-error {
+	--tilly-state: var(--wp--preset--color--error);
+	border-color: var(--tilly-state);
+}
+
+.woocommerce-info .button,
+.woocommerce-message .button,
+.woocommerce-error .button {
+	float: inline-end;
+	margin-inline-start: 16px;
+}
+
+/* Progress bars: ARIA progressbar with a fill child, or a native progress element. */
+:is(.woocommerce-info, .woocommerce-message, .woocommerce-error, .wc-block-components-notice-banner, .tilly-notice-slot, .wc-block-mini-cart__drawer) [role="progressbar"]:not(progress) {
+	inline-size: 100%;
+	block-size: var(--wp--custom--progress--height);
+	margin-block-start: 12px;
+	background: var(--wp--custom--progress--track);
+	border-radius: 999px;
+	overflow: hidden;
+}
+
+:is(.woocommerce-info, .woocommerce-message, .woocommerce-error, .wc-block-components-notice-banner, .tilly-notice-slot, .wc-block-mini-cart__drawer) [role="progressbar"]:not(progress) > * {
+	display: block;
+	block-size: 100%;
+	/* Overrides inline colors so every bar follows the active color style. */
+	background: var(--tilly-state, var(--wp--custom--progress--fill)) !important;
+	border-radius: 999px;
+}
+
+:is(.woocommerce-info, .woocommerce-message, .woocommerce-error, .wc-block-components-notice-banner, .tilly-notice-slot, .wc-block-mini-cart__drawer) progress {
+	appearance: none;
+	display: block;
+	inline-size: 100%;
+	block-size: var(--wp--custom--progress--height);
+	margin-block-start: 12px;
+	border: 0;
+	border-radius: 999px;
+	overflow: hidden;
+	background: var(--wp--custom--progress--track);
+}
+
+progress::-webkit-progress-bar {
+	background: var(--wp--custom--progress--track);
+}
+
+progress::-webkit-progress-value {
+	background: var(--tilly-state, var(--wp--custom--progress--fill));
+	border-radius: 999px;
+}
+
+progress::-moz-progress-bar {
+	background: var(--tilly-state, var(--wp--custom--progress--fill));
+}
+
+/* Compact version inside the mini-cart drawer. */
+.wc-block-mini-cart__drawer {
+	--wp--custom--progress--height: 8px;
+}
+
+.wc-block-mini-cart__drawer :is(.woocommerce-info, .woocommerce-message, .woocommerce-error, .wc-block-components-notice-banner) {
+	margin-block: 0 12px;
+	padding-block: 14px;
+	padding-inline: 16px;
+	border-radius: 10px;
+	font-size: 0.875rem;
+}

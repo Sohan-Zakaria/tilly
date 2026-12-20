@@ -1,0 +1,287 @@
+/*
+Theme Name: Tilly
+Author: Sohan Zakaria
+Description: A free, lightweight block theme for WooCommerce stores. Tilly works on its own, looks finished with no setup, and keeps cart messages and progress bars clean and consistent. Includes store templates, block patterns and five color styles.
+Version: 1.0.0
+Requires at least: 6.6
+Tested up to: 7.2
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: tilly
+Tags: e-commerce, full-site-editing, block-patterns, block-styles, style-variations, translation-ready, rtl-language-support, custom-colors, custom-menu, editor-style, featured-images, wide-blocks, one-column, grid-layout
+*/
+
+/* Focus is always visible. */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+	outline: 2px solid var(--wp--preset--color--accent);
+	outline-offset: 2px;
+}
+
+/* Links inside running text stay recognizable without color. */
+.wp-block-post-content p a,
+.wp-block-post-content li a,
+.wp-block-comment-content a {
+	text-decoration: underline;
+}
+
+/* Form controls. */
+:where(input:not([type="checkbox"], [type="radio"], [type="submit"], [type="button"]), select, textarea) {
+	min-block-size: 48px;
+	padding-block: 10px;
+	padding-inline: 14px;
+	border: 1px solid var(--wp--preset--color--control);
+	border-radius: 8px;
+	background-color: var(--wp--preset--color--surface);
+	color: var(--wp--preset--color--ink);
+	font: inherit;
+	max-inline-size: 100%;
+	box-sizing: border-box;
+}
+
+.wp-block-search__button {
+	min-block-size: 44px;
+	min-inline-size: 44px;
+}
+
+/* Header: logo, menu and icons share one row; only the menu gives way. */
+.tilly-header__row > .wp-block-site-title,
+.tilly-header__row > :last-child {
+	flex-shrink: 0;
+}
+
+.tilly-header__row > .wp-block-navigation {
+	flex: 1 1 auto;
+	min-inline-size: 0;
+	justify-content: center;
+}
+
+/* Collapse the menu to its toggle on tablets, not only on phones. */
+@media (min-width: 600px) and (max-width: 1023px) {
+	.tilly-header .wp-block-navigation__responsive-container-open:not(.always-shown) {
+		display: flex;
+	}
+
+	.tilly-header .wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) {
+		display: none;
+	}
+
+	.tilly-header .wp-block-navigation__responsive-container-close:not(.always-shown) {
+		display: flex;
+	}
+}
+
+/* While collapsed, the menu toggle sits beside the other icons. */
+@media (max-width: 1023px) {
+	.tilly-header__row > .wp-block-navigation {
+		justify-content: flex-end;
+	}
+}
+
+/* Header: keep icon controls large enough to tap. */
+.tilly-header .wp-block-search__button.has-icon {
+	background: transparent;
+	color: var(--wp--preset--color--ink);
+	padding: 10px;
+	margin: 0;
+	border: 0;
+}
+
+.tilly-header .wc-block-customer-account a,
+.tilly-header .wc-block-mini-cart__button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-block-size: 44px;
+	min-inline-size: 44px;
+}
+
+/* Text-first badges with a decorative icon that follows the accent color. */
+.tilly-icon {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.tilly-icon::before {
+	content: "";
+	flex: none;
+	inline-size: 26px;
+	block-size: 26px;
+	background-color: var(--wp--preset--color--accent);
+	mask: var(--tilly-icon) center / contain no-repeat;
+}
+
+.tilly-icon-truck {
+	--tilly-icon: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v10H2zM14 9h4l4 4v3h-8"/><circle cx="7" cy="18" r="1.5"/><circle cx="18" cy="18" r="1.5"/></svg>');
+}
+
+.tilly-icon-return {
+	--tilly-icon: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 3-6.2M4 4v4h4"/></svg>');
+}
+
+.tilly-icon-shield {
+	--tilly-icon: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>');
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+/* Sections sit flush; templates set their own padding. */
+.wp-site-blocks > * + * {
+	margin-block-start: 0;
+}
+
+/* Long words, code and older content never cause sideways scrolling. */
+main {
+	overflow-wrap: break-word;
+}
+
+.wp-block-post-title,
+.wp-block-post-content :where(h1, h2, h3, h4, h5, h6, p, li, dt, dd, td, th, blockquote) {
+	overflow-wrap: anywhere;
+}
+
+.wp-block-post-content pre {
+	max-inline-size: 100%;
+	overflow: auto;
+}
+
+.wp-block-post-content :where(.wp-caption, img, video, iframe, table) {
+	max-inline-size: 100%;
+}
+
+.wp-block-post-content img {
+	block-size: auto;
+}
+
+.wp-block-post-content .wp-caption {
+	margin-inline: 0;
+}
+
+/* Outline buttons (e.g. product "Add to cart") fill in on hover. */
+.is-style-outline > .wp-block-button__link {
+	transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Specific enough to beat WooCommerce's transparent outline-button rule. */
+.wp-block-button.is-style-outline > .wp-block-button__link.wp-element-button:not(.has-background):hover,
+.wp-block-button.is-style-outline > .wp-block-button__link.wp-element-button:not(.has-background):focus-visible {
+	background-color: var(--wp--preset--color--ink);
+	border-color: var(--wp--preset--color--ink);
+	color: var(--wp--preset--color--surface);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.is-style-outline > .wp-block-button__link {
+		transition: none;
+	}
+}
+
+/* Price filter: slider track and handles line up, number boxes have room. */
+.wc-block-product-filter-price-slider__range input[type="range"] {
+	min-block-size: 0;
+	block-size: 100%;
+	padding: 0;
+	border: 0;
+	background: transparent;
+}
+
+.wc-block-product-filter-price-slider__range {
+	background-color: var(--wp--preset--color--line);
+	border-radius: 999px;
+	margin-block: 12px 20px;
+}
+
+.wc-block-product-filter-price-slider__range .range-bar {
+	background-color: var(--wp--preset--color--accent);
+	border-radius: 999px;
+}
+
+.wc-block-product-filter-price-slider .text input[type="text"] {
+	min-block-size: 0;
+	block-size: var(--tilly-field-height-compact);
+	inline-size: 92px;
+	max-inline-size: none;
+	padding: 0 12px;
+	border: 1px solid var(--wp--preset--color--control);
+	border-radius: 8px;
+	font-size: var(--wp--preset--font-size--small);
+	text-align: center;
+	box-sizing: border-box;
+}
+
+/* ---------------------------------------------------------------
+   Form fields share one comfortable height.
+   --------------------------------------------------------------- */
+:root {
+	--tilly-field-height: 48px;
+	--tilly-field-height-compact: 40px;
+}
+
+:where(input:not([type="checkbox"], [type="radio"], [type="submit"], [type="button"], [type="range"], [type="hidden"], [type="file"]), select) {
+	block-size: var(--tilly-field-height);
+	line-height: 1.2;
+}
+
+.wc-block-components-quantity-selector {
+	block-size: var(--tilly-field-height-compact);
+}
+
+.wc-block-components-quantity-selector input.wc-block-components-quantity-selector__input {
+	min-block-size: 0;
+	block-size: 100%;
+	border: 0;
+}
+
+.wc-block-components-text-input input[type],
+.woocommerce form .form-row input.input-text {
+	block-size: var(--tilly-field-height);
+}
+
+/* Newsletter: the Subscribe button reacts to hover and focus. */
+.tilly-newsletter .wp-block-button__link {
+	cursor: pointer;
+	transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tilly-newsletter .wp-block-button__link:is(:hover, :focus-visible) {
+	background-color: var(--wp--preset--color--surface) !important;
+	color: var(--wp--preset--color--accent) !important;
+	transform: translateY(-2px);
+	box-shadow: 0 8px 20px rgb(0 0 0 / 0.2);
+}
+
+.tilly-newsletter .wp-block-button__link:active {
+	transform: translateY(0);
+	box-shadow: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.tilly-newsletter .wp-block-button__link {
+		transition: none;
+	}
+
+	.tilly-newsletter .wp-block-button__link:is(:hover, :focus-visible) {
+		transform: none;
+	}
+}
+
+/* Short pages (404, empty archives): the footer sits at the bottom of the window. */
+.wp-site-blocks {
+	display: flex;
+	flex-direction: column;
+	min-block-size: 100vh;
+}
+
+.wp-site-blocks > footer.wp-block-template-part {
+	margin-block-start: auto;
+}

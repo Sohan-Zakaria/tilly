@@ -1,0 +1,96 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+	"version": 3,
+	"title": "Dark",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "background",
+					"name": "Background",
+					"color": "#121210"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#1C1C19"
+				},
+				{
+					"slug": "ink",
+					"name": "Ink",
+					"color": "#F2F1EC"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted text",
+					"color": "#BDBBB2"
+				},
+				{
+					"slug": "line",
+					"name": "Line",
+					"color": "#34342F"
+				},
+				{
+					"slug": "control",
+					"name": "Control border",
+					"color": "#8A8A80"
+				},
+				{
+					"slug": "accent",
+					"name": "Accent",
+					"color": "#5CC4A6"
+				},
+				{
+					"slug": "accent-contrast",
+					"name": "Accent contrast",
+					"color": "#121210"
+				},
+				{
+					"slug": "contrast-bg",
+					"name": "Dark section",
+					"color": "#000000"
+				},
+				{
+					"slug": "contrast-text",
+					"name": "Dark section text",
+					"color": "#F2F1EC"
+				},
+				{
+					"slug": "contrast-muted",
+					"name": "Dark section muted text",
+					"color": "#CFCDC4"
+				},
+				{
+					"slug": "tint-1",
+					"name": "Tint 1",
+					"color": "#22302A"
+				},
+				{
+					"slug": "tint-2",
+					"name": "Tint 2",
+					"color": "#322A1F"
+				},
+				{
+					"slug": "tint-3",
+					"name": "Tint 3",
+					"color": "#2A2634"
+				},
+				{
+					"slug": "success",
+					"name": "Success",
+					"color": "#5CC4A6"
+				},
+				{
+					"slug": "warning",
+					"name": "Warning",
+					"color": "#E3B341"
+				},
+				{
+					"slug": "error",
+					"name": "Error",
+					"color": "#F59A93"
+				}
+			]
+		}
+	}
+}

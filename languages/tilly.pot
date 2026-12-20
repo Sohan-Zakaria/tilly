@@ -1,0 +1,359 @@
+# Copyright (C) 2026 Sohan Zakaria
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Tilly 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: tilly\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Tilly"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "A free, lightweight block theme for WooCommerce stores. Tilly works on its own, looks finished with no setup, and keeps cart messages and progress bars clean and consistent. Includes store templates, block patterns and five color styles."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Sohan Zakaria"
+msgstr ""
+
+#: functions.php:40
+msgid "Tilly Store"
+msgstr ""
+
+#: functions.php:41
+msgid "Tilly Sections"
+msgstr ""
+
+#: patterns/announcement-bar.php:18
+msgid "Free shipping and easy returns"
+msgstr ""
+
+#: patterns/announcement-bar.php
+msgctxt "Pattern title"
+msgid "Announcement bar"
+msgstr ""
+
+#: patterns/cart-reassurance.php:18
+msgid "Easy returns within 30 days"
+msgstr ""
+
+#: patterns/cart-reassurance.php:22
+msgid "Secure payment"
+msgstr ""
+
+#: patterns/cart-reassurance.php
+msgctxt "Pattern title"
+msgid "Cart reassurance"
+msgstr ""
+
+#: patterns/category-cards.php:19
+msgid "Shop by category"
+msgstr ""
+
+#: patterns/category-cards.php:27
+msgid "Home and living"
+msgstr ""
+
+#: patterns/category-cards.php:34
+msgid "Clothing"
+msgstr ""
+
+#: patterns/category-cards.php:41
+msgid "Accessories"
+msgstr ""
+
+#: patterns/category-cards.php
+msgctxt "Pattern title"
+msgid "Category cards"
+msgstr ""
+
+#: patterns/comments.php
+msgctxt "Pattern title"
+msgid "Comments"
+msgstr ""
+
+#: patterns/faq.php:18
+msgid "Frequently asked questions"
+msgstr ""
+
+#: patterns/faq.php:22
+msgid "How long does delivery take?"
+msgstr ""
+
+#: patterns/faq.php:23
+msgid "Add your delivery times here."
+msgstr ""
+
+#: patterns/faq.php:28
+msgid "Can I return an item?"
+msgstr ""
+
+#: patterns/faq.php:29
+msgid "Explain your returns policy here."
+msgstr ""
+
+#: patterns/faq.php:34
+msgid "How can I pay?"
+msgstr ""
+
+#: patterns/faq.php:35
+msgid "List the payment methods you accept here."
+msgstr ""
+
+#: patterns/faq.php
+msgctxt "Pattern title"
+msgid "FAQ"
+msgstr ""
+
+#: patterns/featured-products.php:21
+msgid "Featured products"
+msgstr ""
+
+#: patterns/featured-products.php:25
+msgid "View all products"
+msgstr ""
+
+#: patterns/featured-products.php
+msgctxt "Pattern title"
+msgid "Featured products grid"
+msgstr ""
+
+#: patterns/footer-columns.php:22
+msgid "A short line about your store."
+msgstr ""
+
+#: patterns/footer-columns.php:28 patterns/footer-columns.php:31
+msgid "Shop"
+msgstr ""
+
+#: patterns/footer-columns.php:32
+msgid "All products"
+msgstr ""
+
+#: patterns/footer-columns.php:33
+msgid "New in"
+msgstr ""
+
+#: patterns/footer-columns.php:34
+msgid "Sale"
+msgstr ""
+
+#: patterns/footer-columns.php:40 patterns/footer-columns.php:43
+msgid "Help"
+msgstr ""
+
+#: patterns/footer-columns.php:44
+msgid "Shipping"
+msgstr ""
+
+#: patterns/footer-columns.php:45
+msgid "Returns"
+msgstr ""
+
+#: patterns/footer-columns.php:46
+msgid "Contact"
+msgstr ""
+
+#: patterns/footer-columns.php:52 patterns/footer-columns.php:55
+msgid "Company"
+msgstr ""
+
+#: patterns/footer-columns.php:56
+msgid "About"
+msgstr ""
+
+#: patterns/footer-columns.php:57
+msgid "Journal"
+msgstr ""
+
+#: patterns/footer-columns.php:58
+msgid "Privacy"
+msgstr ""
+
+#: patterns/footer-columns.php
+msgctxt "Pattern title"
+msgid "Footer columns"
+msgstr ""
+
+#: patterns/header-actions.php:18 patterns/not-found.php:25
+msgid "Search"
+msgstr ""
+
+#: patterns/header-actions.php
+msgctxt "Pattern title"
+msgid "Header actions"
+msgstr ""
+
+#: patterns/hero.php:20
+msgid "New collection"
+msgstr ""
+
+#: patterns/hero.php:24
+msgid "Simple things, made to last."
+msgstr ""
+
+#: patterns/hero.php:28
+msgid "A fast, clean storefront that puts your products first. Everyday essentials for home and wardrobe."
+msgstr ""
+
+#: patterns/hero.php:33
+msgid "Shop the collection"
+msgstr ""
+
+#: patterns/hero.php:37
+msgid "View lookbook"
+msgstr ""
+
+#: patterns/hero.php
+msgctxt "Pattern title"
+msgid "Hero with image and two buttons"
+msgstr ""
+
+#: patterns/home.php
+msgctxt "Pattern title"
+msgid "Full home page"
+msgstr ""
+
+#: patterns/newsletter.php:20
+msgid "Join our newsletter"
+msgstr ""
+
+#: patterns/newsletter.php:24
+msgid "Get news about new arrivals and offers."
+msgstr ""
+
+#: patterns/newsletter.php:30
+msgid "Subscribe"
+msgstr ""
+
+#: patterns/newsletter.php
+msgctxt "Pattern title"
+msgid "Newsletter band"
+msgstr ""
+
+#: patterns/no-products.php:18
+msgid "No products were found."
+msgstr ""
+
+#: patterns/no-products.php
+msgctxt "Pattern title"
+msgid "No products found"
+msgstr ""
+
+#: patterns/not-found.php:18
+msgid "Page not found"
+msgstr ""
+
+#: patterns/not-found.php:22
+msgid "The page may have moved. Try a search, or go back to the home page."
+msgstr ""
+
+#: patterns/not-found.php:28
+msgid "Go to the home page"
+msgstr ""
+
+#: patterns/not-found.php
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr ""
+
+#: patterns/post-grid.php:38
+msgid "Nothing was found."
+msgstr ""
+
+#: patterns/post-grid.php
+msgctxt "Pattern title"
+msgid "Post grid"
+msgstr ""
+
+#: patterns/related-products.php:20
+msgid "Related products"
+msgstr ""
+
+#: patterns/related-products.php
+msgctxt "Pattern title"
+msgid "Related products"
+msgstr ""
+
+#: patterns/sale-banner.php:18
+msgid "End of season sale"
+msgstr ""
+
+#: patterns/sale-banner.php:22
+msgid "Selected items at reduced prices for a limited time."
+msgstr ""
+
+#: patterns/sale-banner.php:27
+msgid "Shop the sale"
+msgstr ""
+
+#: patterns/sale-banner.php
+msgctxt "Pattern title"
+msgid "Sale banner"
+msgstr ""
+
+#: patterns/shop-filters.php:23
+msgid "Filters"
+msgstr ""
+
+#: patterns/shop-filters.php:34
+msgid "Clear filters"
+msgstr ""
+
+#: patterns/shop-filters.php:42
+msgid "Price"
+msgstr ""
+
+#: patterns/shop-filters.php:52
+msgid "Category"
+msgstr ""
+
+#: patterns/shop-filters.php:62
+msgid "Availability"
+msgstr ""
+
+#: patterns/shop-filters.php
+msgctxt "Pattern title"
+msgid "Product filters"
+msgstr ""
+
+#: patterns/testimonials.php:19
+msgid "What customers say"
+msgstr ""
+
+#: patterns/testimonials.php:26 patterns/testimonials.php:35 patterns/testimonials.php:44
+msgid "Add a short quote from a real customer here."
+msgstr ""
+
+#: patterns/testimonials.php:30 patterns/testimonials.php:39 patterns/testimonials.php:48
+msgid "Customer name"
+msgstr ""
+
+#: patterns/testimonials.php
+msgctxt "Pattern title"
+msgid "Testimonials"
+msgstr ""
+
+#: patterns/trust-badges.php:20
+msgid "Free shipping"
+msgstr ""
+
+#: patterns/trust-badges.php:23
+msgid "30-day easy returns"
+msgstr ""
+
+#: patterns/trust-badges.php:26
+msgid "Secure checkout"
+msgstr ""
+
+#: patterns/trust-badges.php
+msgctxt "Pattern title"
+msgid "Trust badges row"
+msgstr ""
